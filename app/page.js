@@ -43,17 +43,17 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section split">
-        <div>
+      <section className="section history">
+        <div className="history-copy">
           <p className="eyebrow">Nossa história</p>
           <h2>Uma história de família, desde {site.since}</h2>
           <p>A Gula Gula nasceu em {site.since} e segue sendo construída em família, hoje com mãe e filha à frente do sonho. É essa continuidade que aparece em cada bolo de festa, docinho e salgado que sai da cozinha.</p>
           <p>Tradição e qualidade, como a própria casa resume, sem perder o carinho de confeitaria artesanal.</p>
-          <figure className="history-photo">
-            <Image src="/images/mae-filha.webp" alt="Mãe e filha à frente da Gula Gula, em frente à loja" width={1066} height={1421} sizes="(max-width: 860px) 184vw, 1120px" loading="eager" />
-          </figure>
         </div>
-        <aside className="info-panel">
+        <figure className="history-photo">
+          <Image src="/images/mae-filha.webp" alt="Mãe e filha à frente da Gula Gula, em frente à loja" width={1066} height={1421} sizes="(max-width: 860px) 184vw, 1120px" loading="eager" />
+        </figure>
+        <aside className="info-panel history-info">
           <h3>Horários</h3>
           {site.hours.map(([d, h]) => <p key={d}><span>{d}</span><strong>{h}</strong></p>)}
           <h3>Retirada de encomendas</h3>
