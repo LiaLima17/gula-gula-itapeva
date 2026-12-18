@@ -120,3 +120,16 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--rose);border-col
 }
 .card-foot{flex-wrap:wrap;gap:.5rem .8rem}
 .card-foot .menu-price,.card-foot a{white-space:nowrap}
+
+/* Nossa história equilibrada: texto e horários à esquerda, foto ocupando a altura à direita */
+.history{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"copy photo" "info photo";column-gap:3rem;row-gap:1.8rem;align-items:start}
+.history-copy{grid-area:copy}
+.history-copy p{color:var(--muted);font-size:1.05rem}
+.history .history-photo{grid-area:photo;margin:0;height:100%;align-self:stretch}
+.history .history-photo img{height:100%;aspect-ratio:auto;object-position:50% 18%}
+.history-info{grid-area:info}
+@media(max-width:860px){
+ .history{grid-template-columns:1fr;grid-template-areas:"copy" "photo" "info";row-gap:1.6rem}
+ .history .history-photo{height:auto}
+ .history .history-photo img{height:auto;aspect-ratio:4/3;object-position:50% 26%}
+}
